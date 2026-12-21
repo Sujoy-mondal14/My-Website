@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import assets from '../assets/assets.js';
+import assets from '../../assets/AgencyAi_assets/assets.js';
 import ThemeToggleBtn from './ThemeToggleBtn.jsx';
 import { motion } from "motion/react"
 

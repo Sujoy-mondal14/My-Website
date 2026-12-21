@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { fetchProjects } from '../services/projectService.js'
+import { fetchProjects } from '../services/protfolio/projectService.js'
 
 const TODAY_DATE = new Date().toLocaleDateString()
 
@@ -169,11 +169,10 @@ function ProjectsPage({ suspendAutoLoadRef }) {
               <button
                 key={opt.key}
                 type="button"
-                className={`px-5 sm:px-6 py-2 rounded-full text-xs font-bold tracking-wider uppercase transition-all duration-200 border cursor-pointer ${
-                  sortBy === opt.key
+                className={`px-5 sm:px-6 py-2 rounded-full text-xs font-bold tracking-wider uppercase transition-all duration-200 border cursor-pointer ${sortBy === opt.key
                     ? 'bg-white text-[#17689d] border-white shadow-md'
                     : 'text-white border-white/30 bg-white/10 hover:bg-white/20'
-                }`}
+                  }`}
                 onClick={() => handleSortChange(opt.key)}
               >
                 {opt.label}
@@ -190,8 +189,8 @@ function ProjectsPage({ suspendAutoLoadRef }) {
           {projects.length === 0 && loading
             ? Array.from({ length: 4 }).map((_, idx) => <FolderSkeleton key={`skel-${idx}`} />)
             : projects.map((project, index) => (
-                <FolderCard key={`${sortBy}-${project.id}-${index}`} project={project} />
-              ))}
+              <FolderCard key={`${sortBy}-${project.id}-${index}`} project={project} />
+            ))}
         </div>
 
         {/* Loading / Infinite Scroll & Manual Fallback Trigger */}

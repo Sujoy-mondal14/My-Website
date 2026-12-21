@@ -1,4 +1,4 @@
-import { apiFetch } from '../utils/api.js'
+import { apiFetch } from '../../utils/protfolio/api.js'
 
 // Fallback project data if all network sources fail
 const MOCK_PROJECTS = [

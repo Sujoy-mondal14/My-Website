@@ -1,4 +1,4 @@
-import assets from '../assets/assets';
+import assets from '../../assets/AgencyAi_assets/assets.js';
 import { motion } from "motion/react"
 
 const Hero = () => {

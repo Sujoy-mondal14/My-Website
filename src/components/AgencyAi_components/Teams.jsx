@@ -1,6 +1,6 @@
 import Title from "./Title.jsx";
 import {LoremIpsum} from 'lorem-ipsum'
-import {teamData} from './../assets/assets.js'
+import {teamData} from '../../assets/AgencyAi_assets/assets.js'
 
 const Teams = () => {
     const lorem = new LoremIpsum();

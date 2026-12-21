@@ -1,5 +1,5 @@
 import toast from "react-hot-toast";
-import assets from "../assets/assets.js";
+import assets from "../../assets/AgencyAi_assets/assets.js";
 import Title from "./Title.jsx";
 import { LoremIpsum } from 'lorem-ipsum'
 

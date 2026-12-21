@@ -1,4 +1,4 @@
-import {company_logos} from './../assets/assets.js'
+import {company_logos} from '../../assets/AgencyAi_assets/assets.js'
 
 const TrustedBy = () => {
     return (

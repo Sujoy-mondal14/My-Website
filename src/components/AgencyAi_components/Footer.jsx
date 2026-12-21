@@ -1,4 +1,4 @@
-import assets from "../assets/assets.js";
+import assets from "../../assets/AgencyAi_assets/assets.js";
 import {LoremIpsum} from 'lorem-ipsum'
 
 const Footer = ({theme}) => {

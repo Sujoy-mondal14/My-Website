@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { fetchProfile } from '../services/profileService'
+import { fetchProfile } from '../../services/protfolio/profileService.js'
 
 function HomePage({ onNavigate }) {
   const heroRef = useRef(null)

@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import assets from '../assets/assets';
+import assets from '../../assets/AgencyAi_assets/assets';
 
 
 const ThemeToggleBtn = ({theme, setTheme}) => {

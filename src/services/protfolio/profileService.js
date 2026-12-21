@@ -1,4 +1,4 @@
-import { apiFetch, BASE_URL } from '../utils/api.js'
+import { apiFetch, BASE_URL } from '../../utils/protfolio/api.js'
 
 const FALLBACK_PROFILE = {
   name: 'Sujoy Mondal',

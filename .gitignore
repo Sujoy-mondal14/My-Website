@@ -24,3 +24,5 @@ dist-ssr
 *.sln
 *.sw?
 .env.production
+
+AWS_LAMBDA_SETUP_GUIDE.md
